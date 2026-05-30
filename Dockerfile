@@ -68,4 +68,6 @@ RUN python -m pip install --upgrade pip && \
 COPY --chown=user:user . /home/user/app
 
 EXPOSE 7860
+
+# Default command runs the server, but can be overridden to run chatbot
 CMD ["python", "server.py"]
